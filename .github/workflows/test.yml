@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          repository: lutaml/lutaml-model-ts
+          repository: lutaml/lutaml-ts
           ref: a91e37d59b81bd2d78654e26ec55ac7b91fd8117
           path: .build/lutaml-ts-source
           persist-credentials: false
