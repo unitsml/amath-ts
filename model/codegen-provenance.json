@@ -1,5 +1,5 @@
 {
-  "repository": "https://github.com/lutaml/lutaml-model-ts",
+  "repository": "https://github.com/lutaml/lutaml-ts",
   "revision": "a91e37d59b81bd2d78654e26ec55ac7b91fd8117",
   "sourceFiles": {
     "src/artifacts/index.ts": "ac6c03439440534f37447cfcf4c66e7c02a0929ab43a82fc11d23090d3ae2574",
@@ -35,11 +35,11 @@
   },
   "bundleSha256": "ba5d1c17c71fedc220f54cac07836f3a8c6667eb9c6dce8b2b7fc32947dbfe7b",
   "outputs": {
-    "index.ts": "e49af2f5557e6a612a55aff162e303f707b5d78c506ae8b7c786d1bfbde50215",
-    "json/codecs.ts": "51850256f12c9f7ab053764e8c9b3afa981f74d437b433697b380c1539e5d7da",
-    "json/index.ts": "04da7a85c42ccd0bbf87fb36268f96f18d515de4cb5acf4c26e72be76dfa8254",
-    "json/runtime.ts": "d9615cd6451b49228233be37be1aaea0ee2b6666b3f7995c70347e053d95c026",
-    "models.ts": "de801bf549b3c757c3eeb0915a4ccebeb083828308d0889f45d504e4e3c99b69",
-    "runtime.ts": "80c4360542db028a13f2c309ebb5216e62d413baa9c010af80dc9577c356e692"
+    "index.ts": "d72288e7462303fb44541ece4a526862026c5ef248498b01c9f4122f76f225f6",
+    "json/codecs.ts": "8fd33d935fa3d4c3486e6167a5063566553e8b0395e8fd8bf678dda1ed55a9eb",
+    "json/index.ts": "127fbe14b378263cc53de5c35ad906b24e92aee47d769014a7ef8e7fcdeadf57",
+    "json/runtime.ts": "a5383d4969007938b4ba2382b099f1a66af9a085a2575eb040c60ad4c2ce7bda",
+    "models.ts": "7d803b0a75e4c18512a0af4d17dc06209ac95ee14e0df63a5fd564017a5838a2",
+    "runtime.ts": "e88bae5b81d07c159f9da1ebf7b7884049d47df7b1227fa8b78c2c0cc158b3c4"
   }
 }
